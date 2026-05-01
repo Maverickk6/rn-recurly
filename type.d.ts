@@ -11,11 +11,6 @@ declare global {
     icon: ImageSourcePropType;
   }
 
-  interface TabIconProps {
-    focused: boolean;
-    icon: ImageSourcePropType;
-  }
-
   interface Subscription {
     id: string;
     icon: ImageSourcePropType;
@@ -48,13 +43,13 @@ declare global {
     daysLeft: number;
   }
 
-  interface UpcomingSubscriptionCardProps extends Omit<
-    UpcomingSubscription,
-    "id"
-  > {}
+  interface UpcomingSubscriptionCardProps {
+    data: UpcomingSubscription;
+  }
 
   interface ListHeadingProps {
     title: string;
+    onPress?: () => void;
   }
 }
 

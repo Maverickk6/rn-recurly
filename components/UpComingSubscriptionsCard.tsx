@@ -4,7 +4,7 @@ import { Image, Text, View } from "react-native";
 
 export default function UpcomingSubscriptionsCard({
   data: { name, price, daysLeft, icon, currency },
-}: UpcomingSubscription) {
+}: UpcomingSubscriptionCardProps) {
   return (
     <View className="upcoming-card">
       <View className="upcoming-row">
